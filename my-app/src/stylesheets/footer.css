@@ -1,0 +1,16 @@
+/* Matches your updated navbar/tertiary background (#747c88) */
+[data-bs-theme="dim"]#footer,
+[data-bs-theme="dim"] #footer {
+    --bs-tertiary-bg: #747c88;
+    --bs-tertiary-bg-rgb: 116, 124, 136;
+    --bs-body-color: #f8fafc;
+    --bs-secondary-color: #f1f5f9;
+    --bs-secondary-color-rgb: 241, 245, 249;
+    --bs-border-color: #a3abb8;
+    background-color: #747c88 !important;
+    border-top-color: #a3abb8 !important;
+}
+
+[data-bs-theme="dim"] #footer small {
+    color: #f1f5f9 !important;
+}

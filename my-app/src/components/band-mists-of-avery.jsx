@@ -47,18 +47,31 @@ export function Body() {
                     <div>
                         <p className='fs-5 text-white'>
                             Mists Of Avery is the artist name of its creator, Mitch Hunter. 
-                            Mitch grew up in Lancaster SC, a town 30 miles south of Charlotte NC. 
-                            Music has always been a vital part of Mitch's life, dating back to piano lessons beginning at age 7, 
-                            the composition of his first piano piece entitled “Destiny” at age 12 (an ironic foretelling of things to come),
-                            and attaining first chair trombone in Lancaster High School band. 
-                            After earning a bachelor's degree in music from Furman University and master's degree in music from University of Tennessee, 
-                            Mitch spent the majority of his life working in church music, as well as providing guitar, keys, and vocals in various cover bands through the years. 
-                            The "Avery" in the artist name refers to his affection for Avery County in the mountains of North Carolina (his beloved “home away from home”). 
-                            Often referred to as “the Highlands,” the area has deep Scots-Irish roots dating back to its earliest settlers, who brought their mandolins, fiddles, dulcimers and more from their various homelands. 
-                            Due to this rich musical heritage, the Appalachian Mountains are considered the birthplace of today’s bluegrass, folk, blues, and country music genres. 
-                            Mists of Avery offers a modern melting pot of different genres and styles, featuring at times the folk instruments and drone notes of Celtic music, but also incorporating influences of jazz and popular music. 
+                            Mitch grew up in Lancaster SC, (near Charlotte NC).
+                            Music has always been a vital part of Mitch's life, including:
+                        </p>
+                        <ul className='fs-5 text-white no-bullets-centered pt-3 pb-3'>
+                            <li>Piano lessons beginning age 7</li>
+                            <li>Composition of his 1st piano piece (entitled “Destiny”) at age 12</li>
+                            <li>Trombone in Lancaster High School band</li>
+                            <li>Bachelor's in music from Furman University</li>
+                            <li>Master's in music from University of Tennessee</li>
+                        </ul>
+                        <p className='fs-5 text-white'>
+                            Mitch spent the majority of his life working in church music, as well as writing music and providing guitar, keys, and vocals in various cover bands through the years.
+                        </p>
+                        <p className='fs-5 text-white'>
+                            The "Avery" in the artist name refers to his affection for Avery County in the mountains of North Carolina (his beloved “home away from home”).
+                            Often referred to as “the Highlands,” the area has deep Scots-Irish roots dating back to its earliest settlers, who brought their mandolins, fiddles, dulcimers and more from their various homelands.
+                            Due to this rich musical heritage, the Appalachian Mountains are considered the birthplace of today’s bluegrass, folk, and country music.
+                        </p>
+                        <p className='fs-5 text-white'>
+                            Mists of Avery offers a modern melting pot of different genres and styles, featuring at times the folk instruments and drone notes of Celtic music, but also incorporating influences of jazz and popular music.
                             Many of the compositions invoke the flavors, personalities, and even names of Avery County’s charming communities, including Elk Park, Crossnore, and Newland.
-                            Mitch Hunter and his wife Kim currently make their home in Concord NC, frequently vacationing at various rental cabins and cottages in Avery and Watauga counties. They look forward to a permanent relocation to Avery County in summer of 2028.
+                        </p>
+                        <p className='fs-5 text-white'>
+                            Mitch Hunter and his wife Kim currently make their home in Concord NC, frequently vacationing at various rental cabins and cottages in Avery and Watauga counties.
+                            They look forward to a permanent relocation to Avery County in summer of 2028.
                         </p>
                         <h3 id="suite-heading" className='body-subheading mt-5 pb-lg-5'>SUITE: ANNUS EXPECTANDI</h3>                        <p className='fs-5 text-white pb-5'>
                             Mists of Avery’s debut album is entitled SUITE: ANNUS EXPECTANDUS, which is Latin for “year of waiting.” 

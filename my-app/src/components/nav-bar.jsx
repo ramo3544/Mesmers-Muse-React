@@ -1,8 +1,9 @@
 import { useState } from 'react'
-import '../stylesheets/nav-bar.css';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap/dist/js/bootstrap.min.js';
-import logo from '../assets/MMR_logo_colorBG.png'
+import '../stylesheets/nav-bar.css';
+import logo from '../assets/mesmers-muse-records-two-tier-600dpi.png'
+import navLogo from '../assets/mesmers-muse-records-stacked-final.png'
 import { HashLink as Link } from 'react-router-hash-link';
 //https://getbootstrap.com/docs/5.3/components/navbar/#offcanvas
 
@@ -21,8 +22,8 @@ export function NavBar() {
     return (
         <>
             <div id='nav-bar'>
-                <nav className="navbar bg-body-tertiary fixed-top object-fit-cover" data-bs-theme='dark'>
-                    <div className="container-fluid pb-2 pt-3">
+                <nav className="navbar bg-body-tertiary fixed-top object-fit-cover" data-bs-theme='dim'>
+                    <div className="container-fluid">
                         <div className="container-logo">
                             <Link className="navbar-brand" to='/mesmers-muse'>
                                 <img id='nav-bar-logo' className='d-lg-inline-block align-text-top rounded' src={logo} alt="Mesmer's Muse"/>
@@ -36,7 +37,7 @@ export function NavBar() {
                         <div className="offcanvas offcanvas-end" tabIndex="-1" id="offcanvasNavbar"
                              aria-labelledby="offcanvasNavbarLabel">
                             <div className="offcanvas-header">
-                                <h5 className="offcanvas-title" id="offcanvasNavbarLabel">Mesmer's Muse</h5>
+                                <img src={navLogo} alt="Brand Logo" height="100" className="d-inline-block align-text-top"/>
                                 <button type="button" className="btn-close" data-bs-dismiss="offcanvas"
                                         aria-label="Close"></button>
                             </div>
